@@ -3,34 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>До пельменей от Леры ❤️</title>
+    <title>До пельменей от Леры</title>
 
-    <!-- Настройки чтобы открывалось как приложение на телефоне -->
-    <meta name="theme-color" content="#161112">
+    <meta name="theme-color" content="#0f0e0e">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Пельмени Леры">
+    <meta name="apple-mobile-web-app-title" content="13 декабря">
 
-    <!-- Иконка пельмешка-подушечки с сердечком -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%231c1416'/%3E%3Cpath d='M25 38 Q50 34 75 38 Q83 40 84 48 Q87 63 84 78 Q83 86 75 87 Q50 91 25 87 Q17 86 16 78 Q13 63 16 48 Q17 40 25 38 Z' fill='%23e8be70' stroke='%23c78832' stroke-width='3'/%3E%3Cpath d='M30 46 Q50 43 70 46 Q74 63 70 80 Q50 83 30 80 Q26 63 30 46 Z' fill='%23fff1cf'/%3E%3Cpath d='M50 22 C46 15, 38 17, 38 22 C38 27, 50 33, 50 33 C50 33, 62 27, 62 22 C62 17, 54 15, 50 22 Z' fill='%23ff6b81'/%3E%3C/svg%3E">
-    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%231c1416'/%3E%3Cpath d='M25 38 Q50 34 75 38 Q83 40 84 48 Q87 63 84 78 Q83 86 75 87 Q50 91 25 87 Q17 86 16 78 Q13 63 16 48 Q17 40 25 38 Z' fill='%23e8be70' stroke='%23c78832' stroke-width='3'/%3E%3Cpath d='M30 46 Q50 43 70 46 Q74 63 70 80 Q50 83 30 80 Q26 63 30 46 Z' fill='%23fff1cf'/%3E%3Cpath d='M50 22 C46 15, 38 17, 38 22 C38 27, 50 33, 50 33 C50 33, 62 27, 62 22 C62 17, 54 15, 50 22 Z' fill='%23ff6b81'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23181617'/%3E%3Cpath d='M50 78 C25 60 18 45 18 33 C18 22 27 15 37 15 C44 15 48 19 50 23 C52 19 56 15 63 15 C73 15 82 22 82 33 C82 45 75 60 50 78 Z' fill='%23f47280'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23181617'/%3E%3Cpath d='M50 78 C25 60 18 45 18 33 C18 22 27 15 37 15 C44 15 48 19 50 23 C52 19 56 15 63 15 C73 15 82 22 82 33 C82 45 75 60 50 78 Z' fill='%23f47280'/%3E%3C/svg%3E">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;800&family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 
     <style>
         :root {
-            --bg-dark: #161112;
-            --card-bg: rgba(36, 26, 28, 0.78);
-            --card-border: rgba(255, 138, 155, 0.18);
-            --gold: #f6c472;
-            --gold-bright: #ffe5b8;
-            --rose: #ff7b8f;
-            --rose-soft: #ffb3be;
-            --text-main: #fcf5f2;
-            --text-muted: #b8a3a6;
+            --bg: #0f0e0e;
+            --card: #181617;
+            --border: rgba(255, 255, 255, 0.08);
+            --text: #f5f2f0;
+            --muted: #8c8583;
+            --accent: #f47280;
+            --warm: #f2c97d;
         }
 
         * {
@@ -41,115 +37,63 @@
         }
 
         body {
-            font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background-color: var(--bg-dark);
-            background-image:
-                radial-gradient(circle at 18% 12%, rgba(255, 123, 143, 0.16) 0%, transparent 45%),
-                radial-gradient(circle at 85% 78%, rgba(246, 196, 114, 0.12) 0%, transparent 50%);
-            color: var(--text-main);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg);
+            color: var(--text);
             min-height: 100vh;
             display: flex;
-            flex-direction: column;
             align-items: center;
-            padding: 20px 16px 36px;
-            overflow-x: hidden;
-            position: relative;
+            justify-content: center;
+            padding: 24px 16px;
         }
 
-        .bg-steam {
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            overflow: hidden;
-            z-index: 0;
-        }
-
-        .floating-item {
-            position: absolute;
-            opacity: 0.08;
-            animation: floatUp linear infinite;
-            user-select: none;
-        }
-
-        @keyframes floatUp {
-            0% { transform: translateY(105vh) rotate(0deg); opacity: 0; }
-            15% { opacity: 0.08; }
-            85% { opacity: 0.08; }
-            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
-        }
-
-        .container {
+        .wrap {
             width: 100%;
-            max-width: 440px;
-            z-index: 2;
+            max-width: 400px;
             display: flex;
             flex-direction: column;
             gap: 14px;
         }
 
-        .status-badge {
-            align-self: center;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(255, 123, 143, 0.12);
-            border: 1px solid rgba(255, 123, 143, 0.3);
-            padding: 6px 14px;
-            border-radius: 999px;
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 1.4px;
-            text-transform: uppercase;
-            color: var(--rose-soft);
-        }
-
-        .pulse-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: var(--rose);
-            box-shadow: 0 0 10px var(--rose);
-            animation: pulse 1.6s infinite;
-        }
-
-        @keyframes pulse {
-            0%, 100% { opacity: 1; transform: scale(1); }
-            50% { opacity: 0.4; transform: scale(0.8); }
-        }
-
-        .header {
+        .top {
             text-align: center;
         }
 
-        .header h1 {
-            font-size: clamp(23px, 6.2vw, 29px);
-            font-weight: 900;
-            line-height: 1.2;
-            background: linear-gradient(135deg, #fff5f6 0%, var(--gold-bright) 55%, var(--rose-soft) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+        .date-pill {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--accent);
+            background: rgba(244, 114, 128, 0.12);
+            padding: 5px 12px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: -0.4px;
             margin-bottom: 4px;
         }
 
-        .header p {
-            color: var(--text-muted);
-            font-size: 13.5px;
-            font-weight: 600;
+        .subtitle {
+            font-size: 14px;
+            color: var(--muted);
         }
 
-        .pelmen-stage {
-            position: relative;
+        /* Кликабельный пельмень */
+        .pelmen-box {
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
+            margin: 2px 0;
         }
 
         .pelmen-btn {
             background: none;
             border: none;
             cursor: pointer;
-            position: relative;
             padding: 4px;
             transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1);
             user-select: none;
@@ -159,1205 +103,430 @@
             transform: scale(0.88) rotate(-3deg);
         }
 
-        .pelmen-glow {
-            position: absolute;
-            width: 145px;
-            height: 115px;
-            background: radial-gradient(circle, rgba(255, 123, 143, 0.25) 0%, rgba(246, 196, 114, 0.16) 45%, transparent 75%);
-            top: 52%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            z-index: -1;
-            filter: blur(12px);
-        }
-
         .pelmen-svg {
-            width: 148px;
-            height: 128px;
-            filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.5));
-            animation: gentleBob 3.5s ease-in-out infinite;
+            width: 112px;
+            height: 86px;
+            display: block;
+            filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45));
         }
 
-        @keyframes gentleBob {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-6px); }
-        }
-
-        .steam-line {
-            animation: steamRise 2.4s ease-in-out infinite;
-            opacity: 0;
-        }
-        .steam-line:nth-child(2) { animation-delay: 0.8s; }
-        .steam-line:nth-child(3) { animation-delay: 1.5s; }
-
-        @keyframes steamRise {
-            0% { transform: translateY(6px); opacity: 0; }
-            40% { opacity: 0.75; }
-            100% { transform: translateY(-14px); opacity: 0; }
-        }
-
-        .tap-hint {
-            font-size: 12.5px;
-            color: var(--text-muted);
+        .tap-count {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: var(--muted);
             margin-top: 2px;
         }
 
-        .tap-counter {
-            color: var(--rose-soft);
-            font-weight: 800;
+        /* Вылетающий текст */
+        .pop-text {
+            position: fixed;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text);
+            pointer-events: none;
+            z-index: 100;
+            white-space: nowrap;
+            animation: popFloat 0.85s ease-out forwards;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+        }
+
+        @keyframes popFloat {
+            0% { transform: translate(-50%, 0) scale(0.85); opacity: 1; }
+            100% { transform: translate(-50%, -60px) scale(1.05); opacity: 0; }
         }
 
         .card {
-            background: var(--card-bg);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid var(--card-border);
-            border-radius: 24px;
-            padding: 18px;
-            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 20px;
         }
 
-        .days-hero {
+        /* Главный счётчик */
+        .countdown-main {
             text-align: center;
-            padding-bottom: 14px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-            margin-bottom: 14px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 16px;
         }
 
-        .days-number {
+        .days-num {
             font-family: 'JetBrains Mono', monospace;
-            font-size: clamp(54px, 15vw, 72px);
-            font-weight: 800;
-            line-height: 1;
-            color: var(--gold-bright);
-            text-shadow: 0 0 32px rgba(255, 123, 143, 0.25);
-        }
-
-        .days-label {
-            font-size: 12.5px;
+            font-size: 60px;
             font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1.4px;
-            color: var(--rose-soft);
-            margin-top: 8px;
+            line-height: 1;
+            color: var(--text);
         }
 
-        .time-grid {
+        .days-text {
+            font-size: 14px;
+            color: var(--muted);
+            margin-top: 6px;
+            font-weight: 500;
+        }
+
+        .hms {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 10px;
             text-align: center;
-        }
-
-        .time-box {
-            background: rgba(0, 0, 0, 0.28);
-            border-radius: 16px;
-            padding: 11px 6px;
-            border: 1px solid rgba(255, 255, 255, 0.04);
-        }
-
-        .time-val {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 25px;
-            font-weight: 800;
-            color: var(--text-main);
-            font-variant-numeric: tabular-nums;
-        }
-
-        .time-unit {
-            font-size: 11px;
-            color: var(--text-muted);
-            font-weight: 600;
-            margin-top: 2px;
-            text-transform: uppercase;
-        }
-
-        /* Прогресс + Календарь */
-        .progress-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 8px;
-        }
-
-        .progress-title {
-            font-size: 13px;
-            font-weight: 700;
-            color: var(--text-main);
-        }
-
-        .progress-percent {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 14px;
-            font-weight: 800;
-            color: var(--rose-soft);
-            font-variant-numeric: tabular-nums;
-        }
-
-        .progress-track {
-            height: 11px;
-            background: rgba(0, 0, 0, 0.45);
-            border-radius: 999px;
-            overflow: hidden;
-            padding: 2px;
-            border: 1px solid rgba(255, 255, 255, 0.06);
-        }
-
-        .progress-fill {
-            height: 100%;
-            width: 0%;
-            border-radius: 999px;
-            background: linear-gradient(90deg, var(--rose), var(--gold));
-            box-shadow: 0 0 12px rgba(255, 123, 143, 0.45);
-            transition: width 0.3s ease;
-        }
-
-        .love-status-msg {
-            margin-top: 10px;
-            font-size: 13px;
-            line-height: 1.45;
-            color: var(--text-main);
-            background: rgba(255, 123, 143, 0.08);
-            padding: 10px 12px;
-            border-radius: 12px;
-            border-left: 3px solid var(--rose);
-        }
-
-        .section-title {
-            font-size: 13px;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            color: var(--gold-bright);
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .section-title-left {
-            display: flex;
-            align-items: center;
             gap: 8px;
         }
 
-        /* Календарь */
-        .cal-weekdays {
-            display: grid;
-            grid-template-columns: repeat(7, 1fr);
-            gap: 6px;
-            text-align: center;
-            font-size: 10.5px;
+        .hms-val {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 22px;
             font-weight: 700;
-            color: var(--text-muted);
-            margin-bottom: 6px;
-            text-transform: uppercase;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .hms-lbl {
+            font-size: 11px;
+            color: var(--muted);
+            margin-top: 2px;
+        }
+
+        /* Прогресс */
+        .progress-top {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: var(--muted);
+            margin-bottom: 10px;
+        }
+
+        .progress-top strong {
+            font-family: 'JetBrains Mono', monospace;
+            color: var(--text);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .bar-bg {
+            height: 6px;
+            background: rgba(255, 255, 255, 0.07);
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .bar-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--accent), var(--warm));
+            border-radius: 999px;
+        }
+
+        /* Календарь */
+        .cal-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--muted);
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
         }
 
         .cal-grid {
             display: grid;
-            grid-template-columns: repeat(7, 1fr);
-            gap: 6px;
+            grid-template-columns: repeat(8, 1fr);
+            gap: 5px;
         }
 
         .cal-day {
-            aspect-ratio: 1 / 1;
-            border-radius: 12px;
-            background: rgba(0, 0, 0, 0.24);
-            border: 1px solid rgba(255, 255, 255, 0.04);
+            aspect-ratio: 1;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid transparent;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            position: relative;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 13px;
-            font-weight: 700;
-            color: var(--text-main);
-            user-select: none;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--muted);
+            line-height: 1;
         }
 
-        .cal-day.pre {
-            opacity: 0.28;
+        .cal-day span.m {
+            font-size: 8px;
+            font-weight: 500;
+            opacity: 0.7;
+            margin-top: 1px;
         }
 
         .cal-day.passed {
-            background: rgba(255, 123, 143, 0.14);
-            border-color: rgba(255, 123, 143, 0.25);
-            color: rgba(255, 179, 190, 0.7);
-        }
-
-        .cal-day.passed::after {
-            content: '♥';
-            position: absolute;
-            font-size: 8px;
-            bottom: 3px;
-            right: 4px;
-            color: var(--rose);
+            background: rgba(244, 114, 128, 0.14);
+            color: var(--accent);
+            text-decoration: line-through;
         }
 
         .cal-day.today {
-            background: rgba(255, 123, 143, 0.24);
-            border: 2px solid var(--rose);
-            color: #ffffff;
-            box-shadow: 0 0 12px rgba(255, 123, 143, 0.35);
+            border-color: var(--text);
+            color: var(--text);
+            background: rgba(255, 255, 255, 0.08);
         }
 
         .cal-day.target {
-            background: linear-gradient(135deg, rgba(246, 196, 114, 0.32), rgba(255, 123, 143, 0.32));
-            border: 2px solid var(--gold);
-            color: var(--gold-bright);
-            box-shadow: 0 0 14px rgba(246, 196, 114, 0.35);
+            background: rgba(242, 201, 125, 0.18);
+            border-color: rgba(242, 201, 125, 0.5);
+            color: var(--warm);
         }
 
-        .cal-month-tag {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 8px;
-            font-weight: 800;
-            text-transform: uppercase;
-            color: var(--gold);
-            line-height: 1;
-            margin-top: 1px;
-        }
-
-        .cal-target-icon {
-            font-size: 10px;
-            line-height: 1;
-            margin-top: 1px;
-        }
-
-        /* Мини-игра */
-        .game-stats {
-            display: flex;
-            gap: 12px;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 12px;
-            font-weight: 700;
-            color: var(--text-muted);
-        }
-
-        .game-stats span {
-            color: var(--rose-soft);
-        }
-
-        .game-wrap {
-            position: relative;
-            border-radius: 18px;
-            overflow: hidden;
-            background: radial-gradient(circle at 50% 20%, #261b1d 0%, #140e0f 100%);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        #game-canvas {
-            display: block;
-            width: 100%;
-            height: auto;
-            aspect-ratio: 360 / 280;
-            touch-action: none;
-            cursor: ew-resize;
-        }
-
-        .game-overlay {
-            position: absolute;
-            inset: 0;
-            background: rgba(20, 14, 15, 0.82);
-            backdrop-filter: blur(4px);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
+        /* Подпись */
+        .note {
             text-align: center;
-            padding: 16px;
-            gap: 10px;
-        }
-
-        .game-overlay.hidden {
-            display: none;
-        }
-
-        .game-overlay-title {
-            font-size: 17px;
-            font-weight: 900;
-            color: var(--gold-bright);
-        }
-
-        .game-overlay-sub {
-            font-size: 12.5px;
-            color: var(--text-muted);
-            line-height: 1.4;
-            max-width: 260px;
-        }
-
-        .game-btn {
-            background: linear-gradient(135deg, var(--rose), #e85d75);
-            color: #ffffff;
-            border: none;
-            border-radius: 999px;
-            padding: 10px 22px;
-            font-family: inherit;
-            font-size: 13px;
-            font-weight: 800;
-            cursor: pointer;
-            box-shadow: 0 6px 18px rgba(255, 123, 143, 0.35);
-            transition: transform 0.12s;
-        }
-
-        .game-btn:active {
-            transform: scale(0.95);
-        }
-
-        /* Записка */
-        .love-note {
-            background: linear-gradient(145deg, rgba(255, 123, 143, 0.14), rgba(36, 26, 28, 0.85));
-            border: 1px solid rgba(255, 123, 143, 0.28);
-        }
-
-        .love-note-text {
             font-size: 13.5px;
-            line-height: 1.55;
-            color: #f9ebed;
+            color: var(--muted);
+            line-height: 1.5;
+            padding: 2px 8px;
         }
 
-        .love-signature {
-            margin-top: 8px;
-            text-align: right;
-            font-size: 13px;
-            font-weight: 800;
-            color: var(--rose-soft);
-        }
-
-        /* Чеклист */
-        .checklist {
-            display: flex;
-            flex-direction: column;
-            gap: 7px;
-        }
-
-        .check-item {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            padding: 10px 12px;
-            background: rgba(0, 0, 0, 0.22);
-            border-radius: 14px;
-            cursor: pointer;
-            transition: background 0.2s, opacity 0.2s, transform 0.1s;
-            user-select: none;
-        }
-
-        .check-item:active {
-            transform: scale(0.98);
-        }
-
-        .check-box {
-            width: 21px;
-            height: 21px;
-            border-radius: 7px;
-            border: 2px solid var(--rose-soft);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            transition: all 0.2s;
-            font-size: 12px;
-            color: #161112;
-            font-weight: 900;
-        }
-
-        .check-item.done .check-box {
-            background: var(--rose-soft);
-        }
-
-        .check-item.done .check-text {
-            text-decoration: line-through;
-            color: var(--text-muted);
-            opacity: 0.7;
-        }
-
-        .check-text {
-            font-size: 13.5px;
+        .note strong {
+            color: var(--text);
             font-weight: 600;
-        }
-
-        .footer {
-            text-align: center;
-            font-size: 12px;
-            color: rgba(184, 163, 166, 0.75);
-            margin-top: 2px;
-            font-weight: 600;
-        }
-
-        .pop-text {
-            position: fixed;
-            font-weight: 800;
-            font-size: 15px;
-            color: var(--rose-soft);
-            pointer-events: none;
-            z-index: 100;
-            animation: popFloat 0.95s ease-out forwards;
-            text-shadow: 0 2px 10px rgba(0,0,0,0.85);
-            white-space: nowrap;
-        }
-
-        @keyframes popFloat {
-            0% { transform: translate(-50%, 0) scale(0.8); opacity: 1; }
-            100% { transform: translate(-50%, -70px) scale(1.12); opacity: 0; }
         }
 
         #confetti {
             position: fixed;
             inset: 0;
             pointer-events: none;
-            z-index: 99;
+            z-index: 50;
         }
     </style>
 </head>
 <body>
     <canvas id="confetti"></canvas>
-    <div class="bg-steam" id="bg-steam"></div>
 
-    <div class="container">
-        <div class="status-badge">
-            <span class="pulse-dot"></span>
-            <span id="badge-text">13 ДЕКАБРЯ</span>
+    <div class="wrap">
+        <div class="top">
+            <div class="date-pill">13 декабря • 06:30</div>
+            <h1 id="title">До пельменей от Леры</h1>
+            <p class="subtitle">Очень тебя люблю и жду</p>
         </div>
 
-        <div class="header">
-            <h1 id="main-title">Дней до пельменей от Леры</h1>
-            <p id="sub-title">Жду тебя, милая ❤️</p>
-        </div>
-
-        <!-- Интерактивный пельмень-подушечка -->
-        <div class="pelmen-stage">
-            <button class="pelmen-btn" id="pelmen-btn" aria-label="Отправить сердечко и пельмешек Лере">
-                <div class="pelmen-glow"></div>
-                <svg class="pelmen-svg" viewBox="0 0 160 138" xmlns="http://www.w3.org/2000/svg">
+        <div class="pelmen-box">
+            <button class="pelmen-btn" id="pelmen-btn" aria-label="Тыкнуть пельмень">
+                <svg class="pelmen-svg" viewBox="0 0 160 115" xmlns="http://www.w3.org/2000/svg">
                     <defs>
-                        <radialGradient id="pillowDough" cx="38%" cy="32%" r="70%">
-                            <stop offset="0%" stop-color="#fff7e2"/>
-                            <stop offset="55%" stop-color="#f3cb80"/>
-                            <stop offset="100%" stop-color="#d49944"/>
-                        </radialGradient>
-                        <linearGradient id="rimDough" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" stop-color="#f5d18c"/>
-                            <stop offset="100%" stop-color="#cf933e"/>
+                        <linearGradient id="dough" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#fff3d6"/>
+                            <stop offset="65%" stop-color="#f2c97d"/>
+                            <stop offset="100%" stop-color="#d49a45"/>
                         </linearGradient>
                     </defs>
-
-                    <path class="steam-line" d="M52 26 Q47 16 53 8" stroke="#ffe1a8" stroke-width="3" fill="none" stroke-linecap="round"/>
-                    <path class="steam-line" d="M108 26 Q103 16 109 8" stroke="#ffe1a8" stroke-width="3" fill="none" stroke-linecap="round"/>
-                    <path class="steam-line" d="M80 17 C75 9, 66 11, 66 17 C66 23, 80 30, 80 30 C80 30, 94 23, 94 17 C94 11, 85 9, 80 17 Z" fill="#ff7b8f"/>
-
-                    <path d="M42 40 Q80 35 118 40 Q130 42 132 54 Q137 84 132 114 Q130 126 118 128 Q80 133 42 128 Q30 126 28 114 Q23 84 28 54 Q30 42 42 40 Z"
-                          fill="url(#rimDough)" stroke="#b87b28" stroke-width="3"/>
-
-                    <g stroke="#a86d20" stroke-width="2.2" stroke-linecap="round" opacity="0.65">
-                        <line x1="50" y1="41" x2="51" y2="48"/>
-                        <line x1="65" y1="39" x2="65" y2="46"/>
-                        <line x1="80" y1="38" x2="80" y2="46"/>
-                        <line x1="95" y1="39" x2="95" y2="46"/>
-                        <line x1="110" y1="41" x2="109" y2="48"/>
-                        <line x1="50" y1="120" x2="51" y2="127"/>
-                        <line x1="65" y1="122" x2="65" y2="129"/>
-                        <line x1="80" y1="122" x2="80" y2="130"/>
-                        <line x1="95" y1="122" x2="95" y2="129"/>
-                        <line x1="110" y1="120" x2="109" y2="127"/>
-                        <line x1="29" y1="60" x2="37" y2="61"/>
-                        <line x1="27" y1="76" x2="35" y2="76"/>
-                        <line x1="27" y1="92" x2="35" y2="92"/>
-                        <line x1="29" y1="108" x2="37" y2="107"/>
-                        <line x1="123" y1="61" x2="131" y2="60"/>
-                        <line x1="125" y1="76" x2="133" y2="76"/>
-                        <line x1="125" y1="92" x2="133" y2="92"/>
-                        <line x1="123" y1="107" x2="131" y2="108"/>
-                    </g>
-
-                    <path d="M47 53 Q80 48 113 53 Q119 84 113 115 Q80 120 47 115 Q41 84 47 53 Z"
-                          fill="url(#pillowDough)" stroke="#c78832" stroke-width="2.2"/>
-
-                    <circle cx="68" cy="81" r="4" fill="#4a3118"/>
-                    <circle cx="92" cy="81" r="4" fill="#4a3118"/>
-                    <circle cx="69.5" cy="79.5" r="1.3" fill="#ffffff"/>
-                    <circle cx="93.5" cy="79.5" r="1.3" fill="#ffffff"/>
-                    <ellipse cx="58" cy="87" rx="5.5" ry="3.2" fill="#ff7b8f" opacity="0.65"/>
-                    <ellipse cx="102" cy="87" rx="5.5" ry="3.2" fill="#ff7b8f" opacity="0.65"/>
-                    <path d="M74 87 Q80 93 86 87" fill="none" stroke="#4a3118" stroke-width="2.8" stroke-linecap="round"/>
+                    <path d="M20 72 C20 32, 140 32, 140 72 C140 94, 112 100, 80 100 C48 100, 20 94, 20 72 Z" fill="url(#dough)" stroke="#c78832" stroke-width="3"/>
+                    <path d="M26 59 Q38 42 50 53 Q62 37 74 50 Q86 37 98 50 Q110 37 122 53 Q130 47 134 59" fill="none" stroke="#c78832" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="63" cy="73" r="3.8" fill="#3a2613"/>
+                    <circle cx="97" cy="73" r="3.8" fill="#3a2613"/>
+                    <ellipse cx="52" cy="79" rx="5" ry="2.8" fill="#f47280" opacity="0.6"/>
+                    <ellipse cx="108" cy="79" rx="5" ry="2.8" fill="#f47280" opacity="0.6"/>
+                    <path d="M74 78 Q80 84 86 78" fill="none" stroke="#3a2613" stroke-width="2.6" stroke-linecap="round"/>
                 </svg>
             </button>
-            <div class="tap-hint">
-                Любви для Леры: <span class="tap-counter" id="tap-count">0</span> ❤️
-            </div>
+            <div class="tap-count" id="tap-count">0 🥟</div>
         </div>
 
-        <!-- Основной таймер -->
         <div class="card">
-            <div class="days-hero">
-                <div class="days-number" id="days">--</div>
-                <div class="days-label" id="days-label">дней до пельменей от Леры</div>
+            <div class="countdown-main">
+                <div class="days-num" id="days">--</div>
+                <div class="days-text" id="days-label">дней осталось</div>
             </div>
-
-            <div class="time-grid">
-                <div class="time-box">
-                    <div class="time-val" id="hours">00</div>
-                    <div class="time-unit" id="hours-label">часов</div>
+            <div class="hms">
+                <div>
+                    <div class="hms-val" id="hours">00</div>
+                    <div class="hms-lbl" id="hours-lbl">часов</div>
                 </div>
-                <div class="time-box">
-                    <div class="time-val" id="minutes">00</div>
-                    <div class="time-unit" id="minutes-label">минут</div>
+                <div>
+                    <div class="hms-val" id="minutes">00</div>
+                    <div class="hms-lbl" id="minutes-lbl">минут</div>
                 </div>
-                <div class="time-box">
-                    <div class="time-val" id="seconds">00</div>
-                    <div class="time-unit" id="seconds-label">секунд</div>
+                <div>
+                    <div class="hms-val" id="seconds">00</div>
+                    <div class="hms-lbl" id="seconds-lbl">секунд</div>
                 </div>
             </div>
         </div>
 
-        <!-- Прогресс -->
         <div class="card">
-            <div class="progress-header">
-                <span class="progress-title">Путь к встрече</span>
-                <span class="progress-percent" id="progress-percent">0.0000%</span>
+            <div class="progress-top">
+                <span>Прошло</span>
+                <strong id="pct">0.00%</strong>
             </div>
-            <div class="progress-track">
-                <div class="progress-fill" id="progress-fill"></div>
-            </div>
-            <div class="love-status-msg" id="love-status">
-                Считаю секунды до тебя...
+            <div class="bar-bg">
+                <div class="bar-fill" id="bar"></div>
             </div>
         </div>
 
-        <!-- Календарь -->
         <div class="card">
-            <div class="section-title">
-                <span class="section-title-left"><span>📅</span> Календарь до встречи</span>
-                <span style="font-size: 11px; color: var(--text-muted); font-weight: 700;">ноя – дек</span>
-            </div>
-            <div class="cal-weekdays">
-                <div>Пн</div><div>Вт</div><div>Ср</div><div>Чт</div><div>Пт</div><div>Сб</div><div>Вс</div>
+            <div class="cal-title">
+                <span>Календарь</span>
+                <span>13 окт — 13 дек</span>
             </div>
             <div class="cal-grid" id="cal-grid"></div>
         </div>
 
-        <!-- Мини-игра -->
-        <div class="card">
-            <div class="section-title">
-                <span class="section-title-left"><span>🍲</span> Поймай в бульон</span>
-                <div class="game-stats">
-                    <div>Счёт: <span id="game-score">0</span></div>
-                    <div>Рекорд: <span id="game-best">0</span></div>
-                </div>
-            </div>
-            <div class="game-wrap">
-                <canvas id="game-canvas"></canvas>
-                <div class="game-overlay" id="game-overlay">
-                    <div class="game-overlay-title" id="game-over-title">Пельмешки в бульон!</div>
-                    <div class="game-overlay-sub" id="game-over-sub">
-                        Двигай кастрюльку пальцем, лови подушечки и сердечки.<br>Масло не лови — оно лишнее 😉
-                    </div>
-                    <button class="game-btn" id="game-start-btn">Играть 🎮</button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Признание для Леры -->
-        <div class="card love-note">
-            <div class="section-title">
-                <span class="section-title-left"><span>💌</span> Для тебя ❤️</span>
-            </div>
-            <div class="love-note-text">
-                Лера, я очень сильно тебя люблю. Жду 13 декабря — не только ради самых вкусных пельменей, а чтобы просто крепко обнять тебя и не отпускать.
-            </div>
-            <div class="love-signature">
-                Твой Данечка❤️
-            </div>
-        </div>
-
-        <!-- План на 13 декабря -->
-        <div class="card">
-            <div class="section-title">
-                <span class="section-title-left"><span>✨</span> План на 13 декабря</span>
-            </div>
-            <div class="checklist" id="checklist"></div>
-        </div>
-
-        <div class="footer">
-            Даня ❤️ Лера
+        <div class="note">
+            Люблю тебя, Лера. Жду не дождусь ❤️<br>
+            <strong>Твой Данила</strong>
         </div>
     </div>
 
     <script>
-        // === НАСТРОЙКИ ДАТ ===
-        const START_DATE = new Date(2026, 10, 20, 0, 0, 0).getTime();
-        const TARGET_DATE = new Date(2026, 11, 13, 0, 0, 0).getTime();
+        // Старт: 13 октября 2026 в 22:45 (месяц 9 = октябрь)
+        // Финиш: 13 декабря 2026 в 06:30 (месяц 11 = декабрь)
+        const START = new Date(2026, 9, 13, 22, 45, 0).getTime();
+        const TARGET = new Date(2026, 11, 13, 6, 30, 0).getTime();
+        let confettiOn = false;
 
-        let confettiStarted = false;
-        let lastCalDayKey = '';
-
-        function declOfNum(number, titles) {
-            const cases = [2, 0, 1, 1, 1, 2];
-            return titles[(number % 100 > 4 && number % 100 < 20) ? 2 : cases[(number % 10 < 5) ? number % 10 : 5]];
+        function decl(n, words) {
+            const c = [2, 0, 1, 1, 1, 2];
+            return words[(n % 100 > 4 && n % 100 < 20) ? 2 : c[(n % 10 < 5) ? n % 10 : 5]];
         }
 
-        // === КАЛЕНДАРЬ (16 ноября – 13 декабря 2026, ровно 4 недели) ===
-        function renderCalendar() {
-            const now = new Date();
-            const todayKey = `${now.getFullYear()}-${now.getMonth()}-${now.getDate()}`;
-            if (todayKey === lastCalDayKey) return;
-            lastCalDayKey = todayKey;
-
-            const todayMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
-            const startMidnight = new Date(2026, 10, 20).getTime();
-            const targetMidnight = new Date(2026, 11, 13).getTime();
-
-            const grid = document.getElementById('cal-grid');
-            grid.innerHTML = '';
-
-            for (let i = 0; i < 28; i++) {
-                const cellDate = new Date(2026, 10, 16 + i);
-                const cellTime = cellDate.getTime();
-                const dayNum = cellDate.getDate();
-                const monthIdx = cellDate.getMonth();
-
-                const el = document.createElement('div');
-                el.className = 'cal-day';
-
-                if (cellTime === targetMidnight) {
-                    el.classList.add('target');
-                    el.innerHTML = `<span>${dayNum}</span><span class="cal-target-icon">🥟</span>`;
-                } else if (cellTime === todayMidnight) {
-                    el.classList.add('today');
-                    el.innerHTML = `<span>${dayNum}</span>${dayNum === 1 ? '<span class="cal-month-tag">дек</span>' : ''}`;
-                } else if (cellTime < startMidnight) {
-                    el.classList.add('pre');
-                    el.innerHTML = `<span>${dayNum}</span>`;
-                } else if (cellTime < todayMidnight) {
-                    el.classList.add('passed');
-                    el.innerHTML = `<span>${dayNum}</span>${dayNum === 1 ? '<span class="cal-month-tag">дек</span>' : ''}`;
-                } else {
-                    el.innerHTML = `<span>${dayNum}</span>${(monthIdx === 11 && dayNum === 1) ? '<span class="cal-month-tag">дек</span>' : ''}`;
-                }
-
-                grid.appendChild(el);
-            }
-        }
-
-        function updateTimer() {
-            renderCalendar();
-
+        function tick() {
             const now = Date.now();
-            let diff = TARGET_DATE - now;
+            const diff = TARGET - now;
 
             if (diff <= 0) {
+                document.getElementById('title').textContent = 'Лера приехала ❤️';
                 document.getElementById('days').textContent = '0';
-                document.getElementById('days-label').textContent = 'ЭТОТ ДЕНЬ НАСТАЛ!';
+                document.getElementById('days-label').textContent = 'время пельменей';
                 document.getElementById('hours').textContent = '00';
                 document.getElementById('minutes').textContent = '00';
                 document.getElementById('seconds').textContent = '00';
-                document.getElementById('progress-percent').textContent = '100.0000%';
-                document.getElementById('progress-fill').style.width = '100%';
-
-                document.getElementById('badge-text').textContent = 'ЛЕРА РЯДОМ ❤️';
-                document.getElementById('main-title').textContent = 'ЛЕРА И ПЕЛЬМЕНИ ТУТ!';
-                document.getElementById('love-status').innerHTML = '🥳 Ты здесь! Люблю тебя бесконечно ❤️🍲';
-
-                if (!confettiStarted) {
-                    confettiStarted = true;
-                    startConfetti();
+                document.getElementById('pct').textContent = '100.00%';
+                document.getElementById('bar').style.width = '100%';
+                if (!confettiOn) {
+                    confettiOn = true;
+                    runConfetti();
                 }
                 return;
             }
 
-            const d = Math.floor(diff / (1000 * 60 * 60 * 24));
-            const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
-            const m = Math.floor((diff / 1000 / 60) % 60);
+            const d = Math.floor(diff / 86400000);
+            const h = Math.floor((diff / 3600000) % 24);
+            const m = Math.floor((diff / 60000) % 60);
             const s = Math.floor((diff / 1000) % 60);
 
             document.getElementById('days').textContent = d;
-            if (d === 0) {
-                document.getElementById('days-label').textContent = 'меньше суток до встречи!';
-            } else {
-                document.getElementById('days-label').textContent = declOfNum(d, [
-                    'день до пельменей от Леры',
-                    'дня до пельменей от Леры',
-                    'дней до пельменей от Леры'
-                ]);
-            }
+            document.getElementById('days-label').textContent = d === 0
+                ? 'меньше суток'
+                : decl(d, ['день', 'дня', 'дней']) + ' до пельменей от Леры';
 
             document.getElementById('hours').textContent = String(h).padStart(2, '0');
-            document.getElementById('hours-label').textContent = declOfNum(h, ['час', 'часа', 'часов']);
+            document.getElementById('hours-lbl').textContent = decl(h, ['час', 'часа', 'часов']);
 
             document.getElementById('minutes').textContent = String(m).padStart(2, '0');
-            document.getElementById('minutes-label').textContent = declOfNum(m, ['минута', 'минуты', 'минут']);
+            document.getElementById('minutes-lbl').textContent = decl(m, ['минута', 'минуты', 'минут']);
 
             document.getElementById('seconds').textContent = String(s).padStart(2, '0');
-            document.getElementById('seconds-label').textContent = declOfNum(s, ['секунда', 'секунды', 'секунд']);
+            document.getElementById('seconds-lbl').textContent = decl(s, ['секунда', 'секунды', 'секунд']);
 
-            const totalDuration = TARGET_DATE - START_DATE;
-            const passed = Math.max(0, now - START_DATE);
-            const pct = Math.min(100, (passed / totalDuration) * 100);
-
-            document.getElementById('progress-percent').textContent = pct.toFixed(4) + '%';
-            document.getElementById('progress-fill').style.width = pct + '%';
-
-            const statusEl = document.getElementById('love-status');
-            if (d >= 18) {
-                statusEl.textContent = '🥺 Считаю дни до тебя и очень скучаю ❤️';
-            } else if (d >= 10) {
-                statusEl.textContent = '💕 Всё ближе к твоим объятиям и пельменям 🍲';
-            } else if (d >= 4) {
-                statusEl.textContent = '✨ Осталось совсем чуть-чуть до нашей встречи!';
-            } else if (d >= 1) {
-                statusEl.textContent = '💓 Уже почти! Очень тебя люблю, Лера!';
-            } else {
-                statusEl.textContent = '🎉 Считанные часы! Скоро обниму тебя ❤️';
-            }
+            const pct = Math.min(100, Math.max(0, ((now - START) / (TARGET - START)) * 100));
+            document.getElementById('pct').textContent = pct.toFixed(2) + '%';
+            document.getElementById('bar').style.width = pct + '%';
         }
 
-        setInterval(updateTimer, 100);
-        updateTimer();
-
-        // === МНОГО МИЛЫХ ФРАЗ ПРИ ТАПЕ ===
+        // Кликабельный пельмень
         const phrases = [
             'Люблю Леру ❤️',
-            'Самая лучшая! 💕',
-            'Скучаю безумно 🥺',
-            'Моя принцесса 👑',
-            'Хочу обнять 🫂',
-            'Ты моё счастье ✨',
-            'Лера — чудо 💫',
-            'Жду 13 декабря ❤️',
-            'С бульоном и перчиком 🍲',
-            'Моё солнышко ☀️',
-            'Целую в щёчку 😘',
-            'Самая красивая 🌸',
-            'Любимая девочка 💖',
-            'Даня любит Леру 💘',
-            'Скоро увидимся! 🥰',
-            'Нежная моя 🌷',
-            'Сладкая булочка 🥐',
-            'Лучше всех на свете 🌍',
-            'Обнимаю мысленно 🤍',
-            'Мой любимый повар 👩‍🍳',
-            'Только ты и я 💞',
-            'Улыбнись, малыш 😊',
-            'Сердечко твоё 💓',
-            'Самая родная ❤️',
-            'Волшебная Лера ✨',
-            'Таю от тебя 🫠',
-            'Греешь мне душу 🔥',
-            'Милее всех 🐾',
-            'Мечтаю о встрече 💭',
-            'Горячие пельмешки 🥟❤️',
-            'Твой Данила рядом 🫶',
-            'Ты — мой космос 🌌',
-            'Бесконечно люблю ♾️',
-            'Моя радость 🍓'
+            '+1 пельмень 🥟',
+            'Скучаю',
+            'Жду 13 декабря',
+            'Скоро увидимся ❤️',
+            'Самые вкусные пельмени'
         ];
 
-        let lastPhraseIdx = -1;
-        let tapCount = 0;
+        let clicks = 0;
         try {
-            tapCount = parseInt(localStorage.getItem('danya_lera_taps') || '0', 10);
+            clicks = parseInt(localStorage.getItem('pelmen_clicks') || '0', 10);
         } catch(e) {}
-        document.getElementById('tap-count').textContent = tapCount;
+        const tapCountEl = document.getElementById('tap-count');
+        tapCountEl.textContent = clicks + ' 🥟';
 
-        document.getElementById('pelmen-btn').addEventListener('click', (e) => {
-            tapCount++;
-            document.getElementById('tap-count').textContent = tapCount;
-            try { localStorage.setItem('danya_lera_taps', tapCount); } catch(err) {}
+        const pelmenBtn = document.getElementById('pelmen-btn');
+        pelmenBtn.addEventListener('click', (e) => {
+            clicks++;
+            tapCountEl.textContent = clicks + ' 🥟';
+            try { localStorage.setItem('pelmen_clicks', clicks); } catch(err) {}
 
-            let idx;
-            do {
-                idx = Math.floor(Math.random() * phrases.length);
-            } while (idx === lastPhraseIdx && phrases.length > 1);
-            lastPhraseIdx = idx;
+            const rect = pelmenBtn.getBoundingClientRect();
+            const baseX = e.clientX || (rect.left + rect.width / 2);
+            const baseY = e.clientY || (rect.top + 20);
 
             const pop = document.createElement('div');
             pop.className = 'pop-text';
-            pop.textContent = phrases[idx];
-            const x = e.clientX || (window.innerWidth / 2);
-            const y = e.clientY || 220;
-            pop.style.left = Math.min(window.innerWidth - 110, Math.max(110, x + (Math.random() * 50 - 25))) + 'px';
-            pop.style.top = (y - 20) + 'px';
+            pop.textContent = phrases[Math.floor(Math.random() * phrases.length)];
+            pop.style.left = Math.min(window.innerWidth - 80, Math.max(80, baseX + (Math.random() * 44 - 22))) + 'px';
+            pop.style.top = (baseY - 15) + 'px';
             document.body.appendChild(pop);
-            setTimeout(() => pop.remove(), 950);
+            setTimeout(() => pop.remove(), 850);
         });
 
-        // === МИНИ-ИГРА: ПОЙМАЙ В БУЛЬОН ===
-        (function initGame() {
-            const canvas = document.getElementById('game-canvas');
-            const ctx = canvas.getContext('2d');
-            const overlay = document.getElementById('game-overlay');
-            const startBtn = document.getElementById('game-start-btn');
-            const scoreEl = document.getElementById('game-score');
-            const bestEl = document.getElementById('game-best');
-            const overTitle = document.getElementById('game-over-title');
-            const overSub = document.getElementById('game-over-sub');
+        // Календарь с 13 октября по 13 декабря (62 дня)
+        function buildCalendar() {
+            const grid = document.getElementById('cal-grid');
+            const today = new Date();
+            const todayMid = new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime();
+            const targetMid = new Date(2026, 11, 13).getTime();
 
-            const W = 360;
-            const H = 280;
-            const dpr = Math.min(window.devicePixelRatio || 1, 2);
-            canvas.width = W * dpr;
-            canvas.height = H * dpr;
-            ctx.scale(dpr, dpr);
+            for (let i = 0; i < 62; i++) {
+                const date = new Date(2026, 9, 13 + i);
+                const mid = date.getTime();
+                const day = date.getDate();
+                const month = date.getMonth();
 
-            let bestScore = 0;
-            try { bestScore = parseInt(localStorage.getItem('danya_lera_game_best') || '0', 10); } catch(e) {}
-            bestEl.textContent = bestScore;
+                const cell = document.createElement('div');
+                cell.className = 'cal-day';
 
-            let running = false;
-            let score = 0;
-            let lives = 3;
-            let potX = W / 2;
-            const potW = 76;
-            const potH = 30;
-            const potY = H - 38;
-            let items = [];
-            let popups = [];
-            let spawnTimer = 0;
-            let lastTime = 0;
-            let keys = { left: false, right: false };
+                if (mid < todayMid) cell.classList.add('passed');
+                else if (mid === todayMid && mid !== targetMid) cell.classList.add('today');
 
-            function drawPillowPelmen(x, y, size, rot) {
-                ctx.save();
-                ctx.translate(x, y);
-                ctx.rotate(rot);
-                const r = size * 0.45;
-                // Внешний край подушечки
-                ctx.fillStyle = '#d99e44';
-                ctx.strokeStyle = '#a86d20';
-                ctx.lineWidth = 1.6;
-                ctx.beginPath();
-                ctx.roundRect(-size/2, -size/2, size, size, r * 0.65);
-                ctx.fill();
-                ctx.stroke();
-
-                // Пухлая серединка
-                const inner = size * 0.68;
-                ctx.fillStyle = '#fff1cf';
-                ctx.beginPath();
-                ctx.roundRect(-inner/2, -inner/2, inner, inner, r * 0.55);
-                ctx.fill();
-
-                // Глазки
-                ctx.fillStyle = '#4a3118';
-                ctx.beginPath();
-                ctx.arc(-size*0.13, -size*0.03, 1.5, 0, Math.PI*2);
-                ctx.arc(size*0.13, -size*0.03, 1.5, 0, Math.PI*2);
-                ctx.fill();
-                ctx.restore();
-            }
-
-            function drawPot() {
-                ctx.save();
-                ctx.translate(potX, potY);
-
-                // Ручки кастрюли
-                ctx.strokeStyle = '#a8998a';
-                ctx.lineWidth = 3;
-                ctx.beginPath();
-                ctx.arc(-potW/2 - 2, 10, 6, Math.PI * 0.5, Math.PI * 1.5);
-                ctx.stroke();
-                ctx.beginPath();
-                ctx.arc(potW/2 + 2, 10, 6, -Math.PI * 0.5, Math.PI * 0.5);
-                ctx.stroke();
-
-                // Корпус кастрюли
-                ctx.fillStyle = '#453538';
-                ctx.strokeStyle = '#735b60';
-                ctx.lineWidth = 2;
-                ctx.beginPath();
-                ctx.roundRect(-potW/2, 2, potW, potH, [4, 4, 14, 14]);
-                ctx.fill();
-                ctx.stroke();
-
-                // Бульон сверху
-                ctx.fillStyle = '#f6c472';
-                ctx.beginPath();
-                ctx.ellipse(0, 3, potW/2 - 2, 6, 0, 0, Math.PI * 2);
-                ctx.fill();
-
-                // Перчинки в бульоне
-                ctx.fillStyle = '#4a3118';
-                ctx.fillRect(-14, 2, 2, 2);
-                ctx.fillRect(8, 3, 2, 2);
-                ctx.fillRect(-2, 4, 2, 2);
-
-                // Сердечко на кастрюле
-                ctx.fillStyle = '#ff7b8f';
-                ctx.font = '12px sans-serif';
-                ctx.textAlign = 'center';
-                ctx.fillText('❤️', 0, 22);
-
-                ctx.restore();
-            }
-
-            function addPopup(x, y, text, color) {
-                popups.push({ x, y, text, color, life: 1 });
-            }
-
-            function spawnItem() {
-                const rand = Math.random();
-                let type = 'pelmen';
-                if (rand > 0.88) type = 'heart';
-                else if (rand > 0.72) type = 'butter';
-
-                const speedBoost = Math.min(2.2, score * 0.035);
-                items.push({
-                    type,
-                    x: 24 + Math.random() * (W - 48),
-                    y: -20,
-                    size: type === 'pelmen' ? 24 : 22,
-                    vy: (1.7 + Math.random() * 0.9 + speedBoost),
-                    rot: Math.random() * Math.PI,
-                    vRot: (Math.random() - 0.5) * 0.06
-                });
-            }
-
-            function endGame() {
-                running = false;
-                if (score > bestScore) {
-                    bestScore = score;
-                    bestEl.textContent = bestScore;
-                    try { localStorage.setItem('danya_lera_game_best', bestScore); } catch(e) {}
-                }
-                overTitle.textContent = `Наварил ${score} ${declOfNum(score, ['пельмень', 'пельменя', 'пельменей'])}! 🍲`;
-                overSub.textContent = score >= 15
-                    ? 'Лера бы точно похвалила! ❤️'
-                    : 'Попробуй ещё — соберём побольше для Леры!';
-                startBtn.textContent = 'Ещё раз 🔄';
-                overlay.classList.remove('hidden');
-            }
-
-            function loop(ts) {
-                if (!running) return;
-                const dt = Math.min(32, ts - lastTime) / 16.67;
-                lastTime = ts;
-
-                if (keys.left) potX -= 5.5 * dt;
-                if (keys.right) potX += 5.5 * dt;
-                potX = Math.max(potW/2 + 6, Math.min(W - potW/2 - 6, potX));
-
-                spawnTimer -= dt;
-                if (spawnTimer <= 0) {
-                    spawnItem();
-                    spawnTimer = Math.max(24, 48 - score * 0.45);
+                if (mid === targetMid) {
+                    cell.classList.add('target');
+                    cell.innerHTML = `${day}<span class="m">🥟</span>`;
+                } else if (i === 0) {
+                    cell.innerHTML = `${day}<span class="m">окт</span>`;
+                } else if (day === 1 && month === 10) {
+                    cell.innerHTML = `${day}<span class="m">ноя</span>`;
+                } else if (day === 1 && month === 11) {
+                    cell.innerHTML = `${day}<span class="m">дек</span>`;
+                } else {
+                    cell.textContent = day;
                 }
 
-                ctx.clearRect(0, 0, W, H);
-
-                // Жизни
-                ctx.font = '14px sans-serif';
-                ctx.textAlign = 'left';
-                ctx.fillText('❤️'.repeat(lives) + '🖤'.repeat(3 - lives), 10, 22);
-
-                // Объекты
-                for (let i = items.length - 1; i >= 0; i--) {
-                    const it = items[i];
-                    it.y += it.vy * dt;
-                    it.rot += it.vRot * dt;
-
-                    if (it.type === 'pelmen') {
-                        drawPillowPelmen(it.x, it.y, it.size, it.rot);
-                    } else if (it.type === 'heart') {
-                        ctx.font = '20px sans-serif';
-                        ctx.textAlign = 'center';
-                        ctx.fillText('❤️', it.x, it.y + 7);
-                    } else {
-                        ctx.font = '20px sans-serif';
-                        ctx.textAlign = 'center';
-                        ctx.fillText('🧈', it.x, it.y + 7);
-                    }
-
-                    // Проверка попадания в кастрюлю
-                    const hitY = it.y >= potY - 6 && it.y <= potY + 18;
-                    const hitX = Math.abs(it.x - potX) <= potW / 2 + 8;
-
-                    if (hitY && hitX) {
-                        if (it.type === 'pelmen') {
-                            score += 1;
-                            scoreEl.textContent = score;
-                            addPopup(it.x, potY - 12, '+1 🥟', '#ffe5b8');
-                        } else if (it.type === 'heart') {
-                            score += 3;
-                            if (lives < 3) lives++;
-                            scoreEl.textContent = score;
-                            addPopup(it.x, potY - 12, '+3 ❤️', '#ff7b8f');
-                        } else {
-                            lives--;
-                            addPopup(it.x, potY - 12, 'Масло мимо!', '#f87171');
-                            if (lives <= 0) {
-                                items.splice(i, 1);
-                                endGame();
-                                return;
-                            }
-                        }
-                        items.splice(i, 1);
-                        continue;
-                    }
-
-                    // Улетел вниз
-                    if (it.y > H + 20) {
-                        if (it.type === 'pelmen') {
-                            lives--;
-                            addPopup(it.x, H - 15, 'Упал!', '#f87171');
-                            if (lives <= 0) {
-                                items.splice(i, 1);
-                                endGame();
-                                return;
-                            }
-                        }
-                        items.splice(i, 1);
-                    }
-                }
-
-                drawPot();
-
-                // Всплывашки в игре
-                for (let i = popups.length - 1; i >= 0; i--) {
-                    const p = popups[i];
-                    p.y -= 1.1 * dt;
-                    p.life -= 0.03 * dt;
-                    if (p.life <= 0) {
-                        popups.splice(i, 1);
-                        continue;
-                    }
-                    ctx.save();
-                    ctx.globalAlpha = p.life;
-                    ctx.fillStyle = p.color;
-                    ctx.font = 'bold 12px Montserrat, sans-serif';
-                    ctx.textAlign = 'center';
-                    ctx.fillText(p.text, p.x, p.y);
-                    ctx.restore();
-                }
-
-                requestAnimationFrame(loop);
+                grid.appendChild(cell);
             }
-
-            function startGame() {
-                score = 0;
-                lives = 3;
-                items = [];
-                popups = [];
-                spawnTimer = 10;
-                scoreEl.textContent = '0';
-                overlay.classList.add('hidden');
-                running = true;
-                lastTime = performance.now();
-                requestAnimationFrame(loop);
-            }
-
-            startBtn.addEventListener('click', startGame);
-
-            function handlePointer(e) {
-                if (!running) return;
-                const rect = canvas.getBoundingClientRect();
-                const x = ((e.clientX - rect.left) / rect.width) * W;
-                potX = Math.max(potW/2 + 6, Math.min(W - potW/2 - 6, x));
-            }
-
-            canvas.addEventListener('pointerdown', handlePointer);
-            canvas.addEventListener('pointermove', (e) => {
-                if (e.buttons > 0 || e.pointerType === 'touch' || e.pointerType === 'mouse') {
-                    handlePointer(e);
-                }
-            });
-
-            window.addEventListener('keydown', (e) => {
-                if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') keys.left = true;
-                if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') keys.right = true;
-            });
-            window.addEventListener('keyup', (e) => {
-                if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') keys.left = false;
-                if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') keys.right = false;
-            });
-
-            // Начальный кадр под оверлеем
-            drawPot();
-        })();
-
-        // === ЧЕКЛИСТ ===
-        const tasks = [
-            { id: 'l1', text: 'Крепко обнять Леру' },
-            { id: 'l2', text: 'Расцеловать с порога' },
-            { id: 'l3_pepper', text: 'Подготовить бульон и молотый перец' },
-            { id: 'l4', text: 'Помочь на кухне' },
-            { id: 'l5', text: 'Съесть горячие пельмешки с любовью' }
-        ];
-
-        let savedChecks = {};
-        try {
-            savedChecks = JSON.parse(localStorage.getItem('danya_lera_checks') || '{}');
-        } catch(e) {}
-
-        const checklistEl = document.getElementById('checklist');
-        tasks.forEach(task => {
-            const item = document.createElement('div');
-            item.className = 'check-item' + (savedChecks[task.id] ? ' done' : '');
-            item.innerHTML = `<div class="check-box">${savedChecks[task.id] ? '✓' : ''}</div><div class="check-text">${task.text}</div>`;
-            item.addEventListener('click', () => {
-                savedChecks[task.id] = !savedChecks[task.id];
-                item.classList.toggle('done', savedChecks[task.id]);
-                item.querySelector('.check-box').textContent = savedChecks[task.id] ? '✓' : '';
-                try { localStorage.setItem('danya_lera_checks', JSON.stringify(savedChecks)); } catch(err) {}
-            });
-            checklistEl.appendChild(item);
-        });
-
-        // === ФОНОВЫЕ СЕРДЕЧКИ И ПЕЛЬМЕШКИ ===
-        const bgSteam = document.getElementById('bg-steam');
-        const bgIcons = ['🥟', '❤️', '🥟', '🤍', '🥟', '💕'];
-        for (let i = 0; i < 14; i++) {
-            const el = document.createElement('div');
-            el.className = 'floating-item';
-            el.textContent = bgIcons[i % bgIcons.length];
-            el.style.left = (Math.random() * 94) + 'vw';
-            el.style.animationDuration = (13 + Math.random() * 14) + 's';
-            el.style.animationDelay = (-Math.random() * 20) + 's';
-            el.style.fontSize = (16 + Math.random() * 14) + 'px';
-            bgSteam.appendChild(el);
         }
 
-        // === КОНФЕТТИ НА 13 ДЕКАБРЯ ===
-        function startConfetti() {
+        function runConfetti() {
             const canvas = document.getElementById('confetti');
             const ctx = canvas.getContext('2d');
             canvas.width = window.innerWidth;
             canvas.height = window.innerHeight;
-            const colors = ['#ff7b8f', '#ffb3be', '#f6c472', '#ffe5b8', '#ffffff'];
-            const pieces = Array.from({ length: 95 }, () => ({
+            const colors = ['#f47280', '#f2c97d', '#ffffff'];
+            const items = Array.from({ length: 65 }, () => ({
                 x: Math.random() * canvas.width,
                 y: Math.random() * -canvas.height,
-                w: 6 + Math.random() * 6,
-                h: 6 + Math.random() * 8,
-                color: colors[Math.floor(Math.random() * colors.length)],
-                vy: 2 + Math.random() * 3.5,
-                vx: Math.random() * 2 - 1,
-                rot: Math.random() * 360,
-                vRot: Math.random() * 6 - 3
+                s: 5 + Math.random() * 5,
+                c: colors[Math.floor(Math.random() * colors.length)],
+                v: 2 + Math.random() * 2.5
             }));
 
-            function draw() {
+            function frame() {
                 ctx.clearRect(0, 0, canvas.width, canvas.height);
-                pieces.forEach(p => {
-                    p.y += p.vy;
-                    p.x += p.vx;
-                    p.rot += p.vRot;
-                    if (p.y > canvas.height) {
-                        p.y = -20;
-                        p.x = Math.random() * canvas.width;
-                    }
-                    ctx.save();
-                    ctx.translate(p.x, p.y);
-                    ctx.rotate(p.rot * Math.PI / 180);
-                    ctx.fillStyle = p.color;
-                    ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
-                    ctx.restore();
+                items.forEach(p => {
+                    p.y += p.v;
+                    if (p.y > canvas.height) p.y = -10;
+                    ctx.fillStyle = p.c;
+                    ctx.fillRect(p.x, p.y, p.s, p.s);
                 });
-                requestAnimationFrame(draw);
+                requestAnimationFrame(frame);
             }
-            draw();
+            frame();
         }
+
+        buildCalendar();
+        tick();
+        setInterval(tick, 200);
     </script>
 </body>
 </html>
